@@ -2,8 +2,9 @@
 # 调整方式：改本文件 → git push pi main → Pi 收件箱同步后下次周任务生效
 #
 # arxiv: 课题 watch 词表——每日采集（08:00）按短语直查 arXiv API（submittedDate 倒序、
-# 只留 2 天内新提交，每词 ≤15 条）。修复 2026-11-23 诊断的"采集漏"：WSP 论文群
-# 连续两周零入管（11-29 第二周实证）。工业面课题（Jev/Agent范式）暂不挂，tavily 已覆盖。
+# 只留 5 天内提交——arXiv 官宣滞后，周五提交次周三才可见，2 天窗会漏；每词 ≤15 条）。
+# 修复 2026-11-23 诊断的"采集漏"：WSP 论文群连续两周零入管（11-29 第二周实证）。
+# 工业面课题（Jev/Agent范式）暂不挂，tavily 已覆盖。
 topics:
   - id: agent-paradigm
     name: Agent范式跟踪
