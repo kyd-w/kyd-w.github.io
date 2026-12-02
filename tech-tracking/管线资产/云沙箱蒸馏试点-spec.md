@@ -21,10 +21,11 @@
 2. 课题 README：`tech-tracking/自我进化智能体跟踪/README.md`
 3. **快照链**：`tech-tracking/自我进化智能体跟踪/` 内全部 `YYYY-MM-DD.md`——日期最大的一份为增量基线；**必须回溯更早快照**核对挂起动作的顺延计数与历史判断线索（W46 dry-run 校准 GAP-1/2：不回溯则挂起断链、判断无出处）
 4. 课题注册表：`tech-tracking/_topics.yaml`（本课题 watch 项）
-5. 作业标准：`tech-tracking/管线资产/周报蒸馏playbook.md`（流程唯一权威，本 spec 不复制其内容只加约束）
-6. 验收标准：`tech-tracking/管线资产/周报验收rubric.md`
-7. 管线状态：`techradar-status/status.json`
-8. 交叉引用（可选）：其他课题目录内最新快照（NOTE-A）
+5. 试点日志：`tech-tracking/管线资产/试点日志.md`——勘误承接/顺延计数核对的关键依据（W47 实录发现 agent 实际依赖它，2026-12-02 起明确入清单）
+6. 作业标准：`tech-tracking/管线资产/周报蒸馏playbook.md`（流程唯一权威，本 spec 不复制其内容只加约束）
+7. 验收标准：`tech-tracking/管线资产/周报验收rubric.md`
+8. 管线状态：`techradar-status/status.json`
+9. 交叉引用（可选）：其他课题目录内最新快照（NOTE-A）
 
 ## 前置条件（任一不满足 → 中止并留痕，不产出快照）
 
@@ -59,6 +60,7 @@
 ## 自检（推 draft 前必过，rubric 镜像）
 
 - [ ] 头部三件套：数据来源+周报链接 / 证据等级声明 / 结论先行
+- [ ] 标题日期=草稿产出日（本周运行周一 YYYY-MM-DD，非覆盖周日期——防与既有快照撞名，W48 教训；2026-12-02 起入 validate_draft 机械化校验）
 - [ ] 每条事实有置信度且 ≤ 周报原级
 - [ ] 判断挂课题框架（两层框架 / 换代史 / 三深度），挂不上的已删除
 - [ ] 增量基线日期已写明
@@ -77,7 +79,7 @@
 | 模型 | `deepseek-chat`（chat completions + function calling） | 用户指定 DeepSeek；与周报合成同源可对照 |
 | 触发 | `systemd/user` 的 `techradar-distill.timer`（Mon 03:00，Persistent） | 全链缓冲，见试点范围表 |
 | 游标 | `~/techradar/health/distill.state`（周号，成功才前移；`--force` 供补跑/演练跳过 P1-P4） | 原 Memory Store 的本地等价物 |
-| 验收器 | harness 确定性校验（自检清单可机械化项：头部三件套/基线日期/URL 日期段/无内网泄漏），失败自动退回返工 1 轮，仍失败留痕不推 | 原 Outcomes 质检器的本地等价物 |
+| 验收器 | harness 确定性校验（自检清单可机械化项：头部三件套/基线日期/URL 日期段/标题日期=草稿产出日/无内网泄漏），失败自动退回返工 1 轮，仍失败留痕不推 | 原 Outcomes 质检器的本地等价物 |
 | 读护栏 | read 白名单=克隆内 `tech-tracking/` `_posts/` `techradar-status/`，单文件 40K 字符截断，无 shell | 模型能力面最小化 |
 | 成本量级 | 周频单次，读 ~10 万 token 级 | 个位数人民币/月 |
 
