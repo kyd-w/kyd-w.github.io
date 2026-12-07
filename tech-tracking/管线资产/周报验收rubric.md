@@ -40,6 +40,7 @@
 
 - **⚠️ 已知缺口**：`publish.py` 在 push 全部失败时**仍返回 `live:{week}`**（待修，rubric 即其补偿机制）——验收禁止以返回值/日志 mode 字段为准
 - **查（云侧）**：`status.json` 的 `site.synced == true`（exporter 已代跑 ls-remote 比对 origin/local；`null` = 当轮 ls-remote 失败，回退 C4 HTTP 判定）且 `site.weekly_post_26h != null`（subject 形如 `技术周报 YYYY-Www`）
+- **⚠️ `weekly_post_26h` 两条边界（12-07 运维检查结论，W49 实录）**：①该字段=克隆内**过去 26 小时** `_posts` 最新 commit——周报 push 约 6 分钟后 exporter 尾声挂点会产生 status snapshot commit（不动 `_posts`、会成为远端 main **tip**）；**API/直查"周报 commit"必须按 `_posts` 路径查（`git log origin/main -- _posts`），勿取 main tip**（W49 踩坑：tip=5405b17 系 snapshot，周报真身=7e63fda 01:32:08，验收记录曾把 tip 误记为周报 commit——exporter 字段一直正确）②周报时刻滑出 26h 窗后该字段自然置 **null（设计内非故障）**——验收须在周报后 26h 内使用此字段，周一晚后回退内网核查/C4
 - **查（内网，深度核查）**：站点克隆内 `git -C /airuntime/workspace/kyd-w.github.io log --oneline --since='26 hours ago' -- _posts` 出现 `技术周报 YYYY-Www` commit（`run_health.sh` 每晚 23:50 已自动做此检查并落 `health/{日期}.status`）；`git ls-remote origin` 的 main HEAD 与本地克隆 HEAD 一致（GitHub TLS 间歇抽风时本地成功≠远端成功）
 - **通道信号**：`last_push.result`（`fail inbox` = 收件箱同步通道有未推遗留；`fail exporter` = status 通道自身未推通——此时本 JSON 也是陈旧的，先看 `generated_at` 判断新鲜度）
 - **失败处置**：手动重推（可挂后台循环自愈）：`cd /airuntime/workspace/kyd-w.github.io && timeout 120 git push origin main:main`
