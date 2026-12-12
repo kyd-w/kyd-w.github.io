@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-13T01:38:51+08:00",
+ "tasks": {
+  "daily-collect": {
+   "ts": "2026-12-12T08:08:29",
+   "step": "collect.done",
+   "status": "ok",
+   "new_total": 26
+  },
+  "weekly-synth": {
+   "ts": "2026-12-13T01:38:51",
+   "step": "synth.done",
+   "status": "ok",
+   "publish": "live:2026-W50"
+  }
+ },
+ "inbox_sync": {
+  "last_commit_at": "2026-12-07T12:55:04+08:00",
+  "subject": "sync: tech-tracking from inbox (2026-12-07 12:55:04)"
+ },
+ "site": {
+  "local_main": "751bc46727acac4e9275f639e1416773bbe5057c",
+  "weekly_post_26h": {
+   "sha": "751bc46727acac4e9275f639e1416773bbe5057c",
+   "subject": "技术周报 2026-W50"
+  },
+  "origin_main": "751bc46727acac4e9275f639e1416773bbe5057c",
+  "synced": true
+ },
+ "mem_available_mb": 3470,
+ "last_push": {
+  "at": "2026-12-13",
+  "result": "01:38:48 ok inbox"
+ }
+}
