@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T01:38:51+08:00",
+ "generated_at": "2026-12-13T08:08:16+08:00",
  "tasks": {
   "daily-collect": {
-   "ts": "2026-12-12T08:08:29",
+   "ts": "2026-12-13T08:08:13",
    "step": "collect.done",
    "status": "ok",
-   "new_total": 26
+   "new_total": 35
   },
   "weekly-synth": {
    "ts": "2026-12-13T01:38:51",
@@ -20,17 +20,17 @@
   "subject": "sync: tech-tracking from inbox (2026-12-07 12:55:04)"
  },
  "site": {
-  "local_main": "751bc46727acac4e9275f639e1416773bbe5057c",
+  "local_main": "1d55186954b93510eb0aa6b0f574bb11d29f6e64",
   "weekly_post_26h": {
    "sha": "751bc46727acac4e9275f639e1416773bbe5057c",
    "subject": "技术周报 2026-W50"
   },
-  "origin_main": "751bc46727acac4e9275f639e1416773bbe5057c",
+  "origin_main": "1d55186954b93510eb0aa6b0f574bb11d29f6e64",
   "synced": true
  },
- "mem_available_mb": 3470,
+ "mem_available_mb": 3452,
  "last_push": {
   "at": "2026-12-13",
-  "result": "01:38:48 ok inbox"
+  "result": "08:04:05 ok inbox"
  }
 }
