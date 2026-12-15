@@ -1,18 +1,16 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T23:50:38+08:00",
+ "generated_at": "2026-12-15T08:06:58+08:00",
  "tasks": {
   "daily-collect": {
-   "ts": "2026-12-14T08:07:39",
+   "ts": "2026-12-15T08:06:55",
    "step": "collect.done",
    "status": "ok",
-   "new_total": 21
+   "new_total": 28
   },
   "weekly-synth": {
-   "ts": "2026-12-13T01:38:51",
-   "step": "synth.done",
-   "status": "ok",
-   "publish": "live:2026-W50"
+   "step": "none",
+   "status": "missing"
   }
  },
  "inbox_sync": {
@@ -20,14 +18,14 @@
   "subject": "sync: tech-tracking from inbox (2026-12-14 11:25:04)"
  },
  "site": {
-  "local_main": "28839b2b8be0b85bc5889e350ce03b6299cf7334",
+  "local_main": "95823a41208cc20be5dedf60a4bee70f3f2e218d",
   "weekly_post_26h": null,
-  "origin_main": "28839b2b8be0b85bc5889e350ce03b6299cf7334",
+  "origin_main": "95823a41208cc20be5dedf60a4bee70f3f2e218d",
   "synced": true
  },
- "mem_available_mb": 3487,
+ "mem_available_mb": 3421,
  "last_push": {
-  "at": "2026-12-14",
-  "result": "23:48:04 ok inbox"
+  "at": "2026-12-15",
+  "result": "08:05:05 ok inbox"
  }
 }
