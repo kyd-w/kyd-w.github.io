@@ -45,7 +45,8 @@ Tier 3  人工断点：危险操作审批（HITL，AgentRQ 验证的模式） �
 | 4 | 平台 agent 能力 | Claude Code/Codex 持续吸收 harness 功能——商品化的持续来源 | 平台是否开始收编决策层/工具层（若是，中间件窗口收窄） | — |
 | 5 | skill/playbook 资产化 | skills.sh 分发、AgentRQ distributed skills、REA skill 各自为政 | 出现标准或市场（= 资产类别转移完成的标志） | — |
 | 6 | 验证/评测基建 | 散点（Jev 校准概率、REA 证据契约、各家 eval） | 独立验证基建项目起飞（脱离 LLM 运行的前提） | — |
-| 7 | **非线性爆点（异轨突破）** | Jev 是样本：与既有发展思路完全不同、直接改写范式方向 | 见下方"范式漂移风险" | — |
+| 7 | **非线性爆点（异轨突破）** | Jev 是样本：与既有发展思路完全不同、直接改写范式方向；12-16 候选"语音×computer use×常驻"经 12-18 拍板立为维度 8 | 见下方"范式漂移风险" | — |
+| 8 | **语音×computer use×常驻（实时多模态操机）** | 立项（2026-12-18 用户拍板）：两周三厂商密集到位——Astra persistent mode+原生音视频（12-11）/dots 全球开放（12-14）/Skydive 实时操机（12-14，GPT-6.1 Terra：实时视频流替代截图循环·17×/26× 响应·OSWorld 11→2min 持平·Fastest ~300cpm）；交互形态从"托管后离开"转向"实时协作、可随时打断"（用户输入恒优先） | Windows 版扩容；Google Gemini 后台 agent/DeepSeek V4.1-Flash CUA 同类节奏；额度经济学（Pro500 Fastest 仅 2.7h/w）演化；独立测速（现全为 OpenAI 自测口径） | [报告](../Astra-Skydive跟踪报告-2026-12-18.html) |
 
 ## 可证伪信号（建档时的预测，逐期打勾/打叉）
 
@@ -102,3 +103,4 @@ Tier 3  人工断点：危险操作审批（HITL，AgentRQ 验证的模式） �
 | 2026-11-15 | W46 周报蒸馏：信号①获官方核实级候选证据（Google Gemini Decisions API 上线+LangChain 集成，[Jev 快照](../Jev跟踪/2026-11-15.html)）；信号②④高置信强化（google/skills 与 agent-skills 双线起量、AWS UAEF 开源）。**证伪方向第二批次**：平台收编决策层实质化——Google 亲自下场决策 API（此前 OpenAI/Microsoft），叠加 IBM+微软行业平台、LangChain $300M、百度 DuMate——按更新约定 #3 记录为对工作假设的第二次挑战验证，若下批次再坐实（平台吞掉决策与工具层的集成案例）则启动全量复审。「平台一体化收编」自本日起从风险观察升级为主动跟踪项 |
 | 2026-12-14 | W50 周报蒸馏（标题级，部分经 W50 验收 C6 核实）：**平台收编信号①多点强化**——Spring AI Agent 类型安全编排图/Gemini 平台全生命周期/AWS Agent Tokenomics 开源；⚠️ Microsoft Agent Framework 条目经验收注记（SK+AutoGen 合并官宣系 2025-10，本周条目旧文新炒候选，不采作本周增量）；**信号⑤ harness 衰退首获学术侧证据**（Freehand"The Bitter Lesson Comes to Agent Harnesses"+活锁/回滚竞态失效样本，标题级）；信号② skills 攻防侧高热（Claude-BugHunter +8k★/周，C6 实证）但标准/市场仍未现；跨框架互操作痛点（LangGraph/CrewAI/Pydantic AI 横评/6 框架退款实验）+FCA 责任归属企业+Nature 通信架构信息变异评测——标准化/制度面/评测面素材。**证伪方向第三批次累积（按更新约定 #3 记录，未达全量复审触发线：无"平台吞掉决策层"的集成级实锤新增）** |
 | 2026-12-16 | 官方一手核验（OpenAI/DeepSeek 公告直查）：**dots 12-14 全球开放**（Plus/Pro/全部 Business+EEA/UK/瑞士，Enterprise 默认开；9 月发布→12-02 进 Plus）——常驻 agent 成 ChatGPT 标配而非独立单品，证伪方向"平台一体化"线常驻 agent 侧实据（语音通话+自有云电脑+4000+ app+specialist dots 企业试点）；**DeepSeek V4.1-Flash-1214**（12-14）官方适配 Codex/Claude Code/OpenCode/DSH 调用 CUA——computer use 能力下沉到模型层、模型厂向 harness 生态供能；GPT-6.3 Astra persistent mode（>24h 独立工作）+原生音视频感知——"语音×computer use×常驻"两周内三厂商同时到位，**维度 7"交互形态变化"候选信号**（是否立观察待拍板） |
+| 2026-12-18 | 拍板立项（用户："可以作为新维度跟踪"）：**维度 8"语音×computer use×常驻（实时多模态操机）"**——12-16 候选信号转正；首个立项样本 Skydive（12-14，与 dots 全球开放同日；**GPT-6.1 Terra 驱动非 Astra**，系统卡附录直查；实时视频流+流式音频 token 替代截图循环=架构级变化；17×/26× 响应·OSWorld 2.1 约 2min/任务 vs 人手中位 1.6h·准确率持平=提速来自管线非智能〔openagents 推断〕；两段式实时 safeguard+特定动作留人复审）；详见[报告](../Astra-Skydive跟踪报告-2026-12-18.html) |
