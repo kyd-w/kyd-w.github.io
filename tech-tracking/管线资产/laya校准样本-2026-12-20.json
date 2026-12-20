@@ -1,0 +1,1202 @@
+[
+ {
+  "date": "2026-11-16",
+  "title": "Planning for Robots That Have to Share the World",
+  "probs": {
+   "相关课题": 0.4674,
+   "无关": 0.2799,
+   "待定": 0.2527
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 1502
+ },
+ {
+  "date": "2026-11-13",
+  "title": "UC Berkeley's evolving agent teams outperform static AI coding setups on GPU ker",
+  "probs": {
+   "相关课题": 0.8092,
+   "无关": 0.0777,
+   "待定": 0.1131
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 197
+ },
+ {
+  "date": "2026-11-08",
+  "title": "Trajectory raises $45M to make AI model training accessible to nontechnical expe",
+  "probs": {
+   "相关课题": 0.6637,
+   "无关": 0.1795,
+   "待定": 0.1567
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 1299
+ },
+ {
+  "date": "2026-11-23",
+  "title": "ag-ui-protocol/ag-ui (+3,455★/wk)",
+  "probs": {
+   "相关课题": 0.7145,
+   "无关": 0.1299,
+   "待定": 0.1556
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 2485
+ },
+ {
+  "date": "2026-11-13",
+  "title": "mattpocock/skills (+8,731★/wk)",
+  "probs": {
+   "相关课题": 0.4063,
+   "无关": 0.3992,
+   "待定": 0.1945
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 206
+ },
+ {
+  "date": "2026-12-10",
+  "title": "VoltAgent/awesome-design-md (+5,939★/wk)",
+  "probs": {
+   "相关课题": 0.5096,
+   "无关": 0.2211,
+   "待定": 0.2692
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 666
+ },
+ {
+  "date": "2026-11-15",
+  "title": "Can AI agents program industrial robots without training data? Berkeley says yes",
+  "probs": {
+   "相关课题": 0.4759,
+   "无关": 0.4568,
+   "待定": 0.0673
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 903
+ },
+ {
+  "date": "2026-11-17",
+  "title": "AI Agents Advance Atomic Modeling and Reveal How Aluminum Nanoparticles Oxidize ",
+  "probs": {
+   "相关课题": 0.5088,
+   "无关": 0.3625,
+   "待定": 0.1287
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 1338
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Frameworks & SDKs — AI Agents & Tools | AgentSpace",
+  "probs": {
+   "相关课题": 0.4139,
+   "无关": 0.3751,
+   "待定": 0.211
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 690
+ },
+ {
+  "date": "2026-11-19",
+  "title": "What Makes an Agent Self-Evolving? – O’Reilly",
+  "probs": {
+   "相关课题": 0.552,
+   "无关": 0.182,
+   "待定": 0.266
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 509
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Singapore AI researchers release local laboratory for self-modifying artificial ",
+  "probs": {
+   "相关课题": 0.5573,
+   "无关": 0.3579,
+   "待定": 0.0848
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 1386
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforc",
+  "probs": {
+   "相关课题": 0.6546,
+   "无关": 0.1642,
+   "待定": 0.1812
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 838
+ },
+ {
+  "date": "2026-11-16",
+  "title": "UC Berkeley's evolving agent teams outperform static AI coding setups on GPU ker",
+  "probs": {
+   "相关课题": 0.8092,
+   "无关": 0.0777,
+   "待定": 0.1131
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 1500
+ },
+ {
+  "date": "2026-11-02",
+  "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learnin",
+  "probs": {
+   "相关课题": 0.472,
+   "无关": 0.4718,
+   "待定": 0.0562
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 2318
+ },
+ {
+  "date": "2026-12-07",
+  "title": "SEABench: Benchmarking Endogenous Misalignment in Self-Evolving Agents",
+  "probs": {
+   "相关课题": 0.4798,
+   "无关": 0.1213,
+   "待定": 0.3989
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 23
+ },
+ {
+  "date": "2026-11-16",
+  "title": "AI Training Environments That Evolve to Target Each Agent’s Weaknesses",
+  "probs": {
+   "相关课题": 0.666,
+   "无关": 0.2512,
+   "待定": 0.0827
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 1494
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Gene",
+  "probs": {
+   "相关课题": 0.3859,
+   "无关": 0.3384,
+   "待定": 0.2757
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 367
+ },
+ {
+  "date": "2026-11-08",
+  "title": "Rethink Decision-Making in the AI Age - Inbound Logistics",
+  "probs": {
+   "相关课题": 0.4506,
+   "无关": 0.3734,
+   "待定": 0.176
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 1306
+ },
+ {
+  "date": "2026-12-07",
+  "title": "kunkundi/crossdesk (+2,822★/wk)",
+  "probs": {
+   "相关课题": 0.6384,
+   "无关": 0.1256,
+   "待定": 0.236
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 41
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Ningyu Zhang@ZJU on X: \"🚀 DAI 2026 | AI Scientists & Self-Evolving Agents Worksh",
+  "probs": {
+   "相关课题": 0.7416,
+   "无关": 0.1536,
+   "待定": 0.1048
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 1873
+ },
+ {
+  "date": "2026-12-17",
+  "title": "IteraCompute/DeepSeek-R1-Distill-Qwen-32B-NVFP4 · Hugging Face",
+  "probs": {
+   "相关课题": 0.4864,
+   "无关": 0.1558,
+   "待定": 0.3578
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 719
+ },
+ {
+  "date": "2026-11-14",
+  "title": "AI agents advance atomic modeling and reveal how aluminum nanoparticles oxidize ",
+  "probs": {
+   "相关课题": 0.8148,
+   "无关": 0.0636,
+   "待定": 0.1216
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 547
+ },
+ {
+  "date": "2026-11-29",
+  "title": "ag-ui-protocol/ag-ui (+3,455★/wk)",
+  "probs": {
+   "相关课题": 0.7145,
+   "无关": 0.1299,
+   "待定": 0.1556
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 390
+ },
+ {
+  "date": "2026-12-20",
+  "title": "What can a self-evolving agent learn from Langfuse traces? - Langfuse",
+  "probs": {
+   "相关课题": 0.5056,
+   "无关": 0.2454,
+   "待定": 0.249
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 1909
+ },
+ {
+  "date": "2026-11-20",
+  "title": "ChromeDevTools/chrome-devtools-mcp (+3,143★/wk)",
+  "probs": {
+   "相关课题": 0.4309,
+   "无关": 0.1601,
+   "待定": 0.409
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 1097
+ },
+ {
+  "date": "2026-11-08",
+  "title": "Google's New Self-Evolving AI Agents Are Actually INSANE!",
+  "probs": {
+   "相关课题": 0.8673,
+   "无关": 0.0652,
+   "待定": 0.0675
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 1314
+ },
+ {
+  "date": "2026-11-05",
+  "title": "Du Xiaoman's Xuanyuan 4.5 Financial LLM Debuts in Hong Kong, Inference Cost Just",
+  "probs": {
+   "相关课题": 0.4916,
+   "无关": 0.3741,
+   "待定": 0.1343
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 2050
+ },
+ {
+  "date": "2026-11-14",
+  "title": "Reverse engineering my Coway air purifier to ditch the cloud",
+  "probs": {
+   "相关课题": 0.5262,
+   "无关": 0.2201,
+   "待定": 0.2537
+  },
+  "top": "相关课题",
+  "gold": "无关",
+  "idx": 583
+ },
+ {
+  "date": "2026-11-19",
+  "title": "google-labs-code/stitch-skills (+1,567★/wk)",
+  "probs": {
+   "相关课题": 0.5889,
+   "无关": 0.1243,
+   "待定": 0.2868
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 522
+ },
+ {
+  "date": "2026-11-29",
+  "title": "[2611.34400] EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in L",
+  "probs": {
+   "相关课题": 0.7004,
+   "无关": 0.1552,
+   "待定": 0.1443
+  },
+  "top": "相关课题",
+  "gold": "相关",
+  "idx": 371
+ },
+ {
+  "date": "2026-12-19",
+  "title": "shanraisshan/claude-code-best-practice (+2,256★/wk)",
+  "probs": {
+   "相关课题": 0.1002,
+   "无关": 0.2774,
+   "待定": 0.6224
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 1583
+ },
+ {
+  "date": "2026-11-24",
+  "title": "Visa Agentic Ready Brings AI Agents Into European Payments - FinTech Magazine",
+  "probs": {
+   "相关课题": 0.3557,
+   "无关": 0.2115,
+   "待定": 0.4328
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 234
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Medium",
+  "probs": {
+   "相关课题": 0.1125,
+   "无关": 0.402,
+   "待定": 0.4855
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 803
+ },
+ {
+  "date": "2026-11-29",
+  "title": "n8n-io/nod (+1,695★/wk)",
+  "probs": {
+   "相关课题": 0.1118,
+   "无关": 0.0587,
+   "待定": 0.8295
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 385
+ },
+ {
+  "date": "2026-11-02",
+  "title": "Show HN: HackerHack – HackerBooks but for Posts Posted on HN",
+  "probs": {
+   "相关课题": 0.2065,
+   "无关": 0.191,
+   "待定": 0.6026
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 2348
+ },
+ {
+  "date": "2026-12-03",
+  "title": "NeurIPS Poster EvoInspect: A Unified Self-Evolving Multi-Agent Framework for Ind",
+  "probs": {
+   "相关课题": 0.0585,
+   "无关": 0.0342,
+   "待定": 0.9073
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 1773
+ },
+ {
+  "date": "2026-12-17",
+  "title": "KKKKhazix/khazix-skills (+1,082★/wk)",
+  "probs": {
+   "相关课题": 0.0578,
+   "无关": 0.2704,
+   "待定": 0.6719
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 748
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety",
+  "probs": {
+   "相关课题": 0.0544,
+   "无关": 0.3966,
+   "待定": 0.5491
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 733
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Open Source tagged #decision-model",
+  "probs": {
+   "相关课题": 0.2431,
+   "无关": 0.1501,
+   "待定": 0.6068
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 409
+ },
+ {
+  "date": "2026-11-22",
+  "title": "Microsoft agent-framework PyPI Package Hijacked",
+  "probs": {
+   "相关课题": 0.2001,
+   "无关": 0.1847,
+   "待定": 0.6152
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 63
+ },
+ {
+  "date": "2026-11-07",
+  "title": "Tesla to wind down Cybertruck production",
+  "probs": {
+   "相关课题": 0.0195,
+   "无关": 0.3095,
+   "待定": 0.671
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 114
+ },
+ {
+  "date": "2026-12-04",
+  "title": "GitHub - miuuyy/Octopus-SI-OS: A self-evolving agentic OS. A new architecture fo",
+  "probs": {
+   "相关课题": 0.381,
+   "无关": 0.2255,
+   "待定": 0.3934
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 810
+ },
+ {
+  "date": "2026-12-16",
+  "title": "BitterSecurity/Decepticon (+3,784★/wk)",
+  "probs": {
+   "相关课题": 0.1673,
+   "无关": 0.3565,
+   "待定": 0.4762
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 1627
+ },
+ {
+  "date": "2026-11-13",
+  "title": "Why writing correct software is hard and why math (alone) won’t help us (2016)",
+  "probs": {
+   "相关课题": 0.2862,
+   "无关": 0.2842,
+   "待定": 0.4296
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 224
+ },
+ {
+  "date": "2026-12-14",
+  "title": "thesysdev/openui (+3,232★/wk)",
+  "probs": {
+   "相关课题": 0.1193,
+   "无关": 0.2772,
+   "待定": 0.6035
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 625
+ },
+ {
+  "date": "2026-11-28",
+  "title": "The AT&T Unix PC (3B1) VM",
+  "probs": {
+   "相关课题": 0.0152,
+   "无关": 0.2897,
+   "待定": 0.6952
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 163
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Kakao Unveils AI Model for Text and Image-Based Decision-Making < IT·Gaming < 기사",
+  "probs": {
+   "相关课题": 0.3257,
+   "无关": 0.321,
+   "待定": 0.3533
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 2174
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trus",
+  "probs": {
+   "相关课题": 0.3289,
+   "无关": 0.1145,
+   "待定": 0.5566
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 2270
+ },
+ {
+  "date": "2026-12-01",
+  "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injec",
+  "probs": {
+   "相关课题": 0.1989,
+   "无关": 0.1445,
+   "待定": 0.6566
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 421
+ },
+ {
+  "date": "2026-12-04",
+  "title": "LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robot",
+  "probs": {
+   "相关课题": 0.2525,
+   "无关": 0.202,
+   "待定": 0.5454
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 829
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Renhuai123/ziwei-doushu (+4,191★/wk)",
+  "probs": {
+   "相关课题": 0.2314,
+   "无关": 0.2775,
+   "待定": 0.4911
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 2437
+ },
+ {
+  "date": "2026-11-22",
+  "title": "Verifying your browser | OpenReview",
+  "probs": {
+   "相关课题": 0.172,
+   "无关": 0.2981,
+   "待定": 0.5299
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 81
+ },
+ {
+  "date": "2026-12-12",
+  "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+  "probs": {
+   "相关课题": 0.2168,
+   "无关": 0.1071,
+   "待定": 0.676
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 1173
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Post-quantum key exchange in Tailscale v1.106",
+  "probs": {
+   "相关课题": 0.0527,
+   "无关": 0.4556,
+   "待定": 0.4917
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 847
+ },
+ {
+  "date": "2026-12-14",
+  "title": "First steps on a new server",
+  "probs": {
+   "相关课题": 0.0299,
+   "无关": 0.3997,
+   "待定": 0.5704
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 634
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+  "probs": {
+   "相关课题": 0.2524,
+   "无关": 0.3244,
+   "待定": 0.4232
+  },
+  "top": "待定",
+  "gold": "无关",
+  "idx": 1056
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI ",
+  "probs": {
+   "相关课题": 0.14,
+   "无关": 0.0619,
+   "待定": 0.7981
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 461
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Run LangGraph, Claude Agent SDK agents with Agents CLI | Google Cloud Blog",
+  "probs": {
+   "相关课题": 0.3547,
+   "无关": 0.1388,
+   "待定": 0.5065
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 1519
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, ",
+  "probs": {
+   "相关课题": 0.1251,
+   "无关": 0.309,
+   "待定": 0.5659
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 29
+ },
+ {
+  "date": "2026-12-03",
+  "title": "LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robot",
+  "probs": {
+   "相关课题": 0.2525,
+   "无关": 0.202,
+   "待定": 0.5454
+  },
+  "top": "待定",
+  "gold": "相关",
+  "idx": 1778
+ },
+ {
+  "date": "2026-11-02",
+  "title": "Mitre ATTACK Framework to Tackle AI Threats - BankInfoSecurity",
+  "probs": {
+   "相关课题": 0.1668,
+   "无关": 0.5352,
+   "待定": 0.298
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 2315
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Increased Capacity Amplifies Direction",
+  "probs": {
+   "相关课题": 0.0232,
+   "无关": 0.8701,
+   "待定": 0.1067
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1897
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Gemini Transcribe 1",
+  "probs": {
+   "相关课题": 0.0348,
+   "无关": 0.7314,
+   "待定": 0.2339
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1053
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Self-hosted software development factory",
+  "probs": {
+   "相关课题": 0.0598,
+   "无关": 0.7574,
+   "待定": 0.1828
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1895
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM System",
+  "probs": {
+   "相关课题": 0.0105,
+   "无关": 0.8839,
+   "待定": 0.1057
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 476
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Claude Community | I've been running my businesses differently lately | Facebook",
+  "probs": {
+   "相关课题": 0.2092,
+   "无关": 0.5455,
+   "待定": 0.2453
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 514
+ },
+ {
+  "date": "2026-11-08",
+  "title": "GitHub New pull request overview page in public preview",
+  "probs": {
+   "相关课题": 0.0157,
+   "无关": 0.5819,
+   "待定": 0.4024
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1319
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Show HN: ExitPath – Open-source ways out of Slack, Notion and Microsoft 365",
+  "probs": {
+   "相关课题": 0.0629,
+   "无关": 0.6076,
+   "待定": 0.3295
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 539
+ },
+ {
+  "date": "2026-11-27",
+  "title": "What are you using to run AI agents in production across different frameworks? :",
+  "probs": {
+   "相关课题": 0.186,
+   "无关": 0.481,
+   "待定": 0.3329
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 770
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Amazon Embraces Open Model Boom - WSJ",
+  "probs": {
+   "相关课题": 0.2886,
+   "无关": 0.596,
+   "待定": 0.1154
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1982
+ },
+ {
+  "date": "2026-11-26",
+  "title": "WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection",
+  "probs": {
+   "相关课题": 0.1918,
+   "无关": 0.4984,
+   "待定": 0.3099
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 1219
+ },
+ {
+  "date": "2026-11-08",
+  "title": "Self-Evolving AI Agents: Architecture, Implementation ...",
+  "probs": {
+   "相关课题": 0.1171,
+   "无关": 0.5258,
+   "待定": 0.3571
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 1315
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Deploying AI Agents in Enterprise Systems",
+  "probs": {
+   "相关课题": 0.0169,
+   "无关": 0.9622,
+   "待定": 0.0209
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 1973
+ },
+ {
+  "date": "2026-11-07",
+  "title": "Google has acquired Crusoe's data center site in southeast Wyoming",
+  "probs": {
+   "相关课题": 0.0449,
+   "无关": 0.6588,
+   "待定": 0.2963
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 123
+ },
+ {
+  "date": "2026-11-21",
+  "title": "DreamCoder: Coding harness and IDE from the author of Mastering Emacs",
+  "probs": {
+   "相关课题": 0.358,
+   "无关": 0.4263,
+   "待定": 0.2156
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 984
+ },
+ {
+  "date": "2026-12-05",
+  "title": "HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classificatio",
+  "probs": {
+   "相关课题": 0.0101,
+   "无关": 0.5037,
+   "待定": 0.4862
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1827
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Ask HN: What are you working on? (November 2026)",
+  "probs": {
+   "相关课题": 0.125,
+   "无关": 0.5505,
+   "待定": 0.3245
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 630
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Our Smallest, Most Efficient Model: Muse Ember",
+  "probs": {
+   "相关课题": 0.0245,
+   "无关": 0.7551,
+   "待定": 0.2204
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 2190
+ },
+ {
+  "date": "2026-11-16",
+  "title": "Show HN: The Last Complication, a Zachtronics-style watchmaking puzzle game",
+  "probs": {
+   "相关课题": 0.0906,
+   "无关": 0.6947,
+   "待定": 0.2147
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1512
+ },
+ {
+  "date": "2026-11-18",
+  "title": "350 years ago, Ole Rømer discovered that light has a finite speed",
+  "probs": {
+   "相关课题": 0.2748,
+   "无关": 0.3894,
+   "待定": 0.3358
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1674
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+  "probs": {
+   "相关课题": 0.0313,
+   "无关": 0.8283,
+   "待定": 0.1404
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 2236
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Decision Models: Jev, Kev, Mammoth, Nimble, and More",
+  "probs": {
+   "相关课题": 0.1159,
+   "无关": 0.832,
+   "待定": 0.0521
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 694
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Decision Models: Jev, Kev, Mammoth, Nimble, and More",
+  "probs": {
+   "相关课题": 0.1159,
+   "无关": 0.832,
+   "待定": 0.0521
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 1520
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Tell HN: Ten years ago I asked HN for help",
+  "probs": {
+   "相关课题": 0.0258,
+   "无关": 0.9173,
+   "待定": 0.0568
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 493
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Be Careful What LLM Agents Automate in HPC Scientific Workflows",
+  "probs": {
+   "相关课题": 0.1929,
+   "无关": 0.4488,
+   "待定": 0.3583
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 737
+ },
+ {
+  "date": "2026-11-16",
+  "title": "'Birdbrain' Is a Misnomer. Crows Make Decisions Faster Than We Can",
+  "probs": {
+   "相关课题": 0.0363,
+   "无关": 0.8233,
+   "待定": 0.1404
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1508
+ },
+ {
+  "date": "2026-12-06",
+  "title": "I'm Archiving the GTK Bindings",
+  "probs": {
+   "相关课题": 0.0476,
+   "无关": 0.6695,
+   "待定": 0.2829
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 2395
+ },
+ {
+  "date": "2026-12-10",
+  "title": "ManimAgent: Self-Evolving Multimodal Agents for Visual Education - ACL Anthology",
+  "probs": {
+   "相关课题": 0.1644,
+   "无关": 0.6567,
+   "待定": 0.1788
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 660
+ },
+ {
+  "date": "2026-11-13",
+  "title": "ByteDance reportedly plans a Muse-like AI agent within weeks - The Next Web",
+  "probs": {
+   "相关课题": 0.1814,
+   "无关": 0.4429,
+   "待定": 0.3757
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 171
+ },
+ {
+  "date": "2026-12-17",
+  "title": "I don't want your goddamn Claude output",
+  "probs": {
+   "相关课题": 0.049,
+   "无关": 0.5653,
+   "待定": 0.3858
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 752
+ },
+ {
+  "date": "2026-12-11",
+  "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+  "probs": {
+   "相关课题": 0.0155,
+   "无关": 0.6746,
+   "待定": 0.3099
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1065
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Self-Editing AI Agents Lost Solved Tasks as Scores Rose - FourWeekMBA",
+  "probs": {
+   "相关课题": 0.0044,
+   "无关": 0.9895,
+   "待定": 0.0061
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 877
+ },
+ {
+  "date": "2026-11-07",
+  "title": "Exclusive: Meet \"sovereign agents,\" AI that keeps itself alive",
+  "probs": {
+   "相关课题": 0.0793,
+   "无关": 0.5931,
+   "待定": 0.3276
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 111
+ },
+ {
+  "date": "2026-12-19",
+  "title": "New DeepSeek V4.1 Flash Is FREE | 3 Ways to Access It",
+  "probs": {
+   "相关课题": 0.1047,
+   "无关": 0.6772,
+   "待定": 0.2182
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 1533
+ },
+ {
+  "date": "2026-11-22",
+  "title": "Tropical Rainforests Species may be surprisingly young",
+  "probs": {
+   "相关课题": 0.0666,
+   "无关": 0.8017,
+   "待定": 0.1318
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 96
+ },
+ {
+  "date": "2026-12-14",
+  "title": "GitHub - AnotiaWang/awesome-decision-models: A curated list of decision models (",
+  "probs": {
+   "相关课题": 0.244,
+   "无关": 0.4906,
+   "待定": 0.2654
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 602
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "probs": {
+   "相关课题": 0.2028,
+   "无关": 0.5805,
+   "待定": 0.2167
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 1963
+ },
+ {
+  "date": "2026-12-09",
+  "title": "What I've learned using decision models - by Ben Lorica 罗瑞卡",
+  "probs": {
+   "相关课题": 0.3499,
+   "无关": 0.5324,
+   "待定": 0.1177
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 452
+ },
+ {
+  "date": "2026-11-02",
+  "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks | Google Cloud Blog",
+  "probs": {
+   "相关课题": 0.1434,
+   "无关": 0.5045,
+   "待定": 0.3521
+  },
+  "top": "无关",
+  "gold": "相关",
+  "idx": 2320
+ },
+ {
+  "date": "2026-12-17",
+  "title": "CU scientists discover first new land mammal from the US in 8 decades",
+  "probs": {
+   "相关课题": 0.0189,
+   "无关": 0.681,
+   "待定": 0.3001
+  },
+  "top": "无关",
+  "gold": "无关",
+  "idx": 762
+ }
+]
