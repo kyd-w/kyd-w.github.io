@@ -15,13 +15,13 @@ topics:
     name: Jev跟踪（决策模型）
     dir: Jev跟踪/
     enabled: true
-    watch: "Jev 1.14 GA；OpenRouter份额变化（护城河硬指标）；StartLux独立验证（待证实）；Decision Index独立化；国内大厂入场信号；Laya多模态跟进与0.4/1.0版本；开源RLCD管线与Jev校准差距"
+    watch: "Jev版本节奏（最新1.16 LTSafe，12-16官宣——首个长期支持版，typesafe.ai/blog/jev-1-16一手核验）；OpenRouter份额变化（护城河硬指标）；StartLux独立验证（待证实）；Decision Index独立化；主流厂商入场（Nvidia Nemotron 3.5 Decision 12-15等；国内=蚂蚁LingDT已命中）；Laya多模态跟进（官方v0.6 CLI --image/--audio/--video + 社区fork laya-vision双线，'落后半拍'旧口径作废）；开源RLCD管线与Jev校准差距"
   - id: self-evolving
     name: 自我进化智能体跟踪
     dir: 自我进化智能体跟踪/
     enabled: true
     arxiv: ["weight-space programming", "self-evolving agent", "self-improving agent", "agent skill learning", "intra-weight injection"]
-    watch: "第4代载体特征（编排OS化/平台吞并）；dots开放生态与system card安全边界；学习循环标准化/技能市场信号；Raven实测可信度（通稿待验证）；Claude skills是否长出学习循环；决策模型进主流harness案例"
+    watch: "第4代载体特征（编排OS化/平台吞并）；dots开放生态与system card安全边界（12-14拍板：事件驱动不周查，官方发布/政策变化才回炉——12-16全球开放首例实证）；学习循环标准化/技能市场信号；Raven实测可信度（通稿待验证）；Claude skills是否长出学习循环；决策模型进主流harness案例（12-14拍板：并入Jev课题维度7跟踪，供给端单一口径，本课题不重复挂）"
   - id: security-risk
     name: 安全风险跟踪（AI冲击）
     dir: 安全风险跟踪/
