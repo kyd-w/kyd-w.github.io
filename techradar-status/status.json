@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T08:14:22+08:00",
+ "generated_at": "2026-12-24T23:50:39+08:00",
  "tasks": {
   "daily-collect": {
    "ts": "2026-12-24T08:14:18",
@@ -18,14 +18,14 @@
   "subject": "sync: tech-tracking from inbox (2026-12-22 14:56:05)"
  },
  "site": {
-  "local_main": "5e5711f83f9bc7eaab5ea3d37170cf2370a14d42",
+  "local_main": "b9dcdc82631deffdb9e1aed08106ba4ef740e33c",
   "weekly_post_26h": null,
-  "origin_main": "5e5711f83f9bc7eaab5ea3d37170cf2370a14d42",
+  "origin_main": "b9dcdc82631deffdb9e1aed08106ba4ef740e33c",
   "synced": true
  },
- "mem_available_mb": 3197,
+ "mem_available_mb": 3303,
  "last_push": {
   "at": "2026-12-24",
-  "result": "08:12:06 ok inbox"
+  "result": "23:48:05 ok inbox"
  }
 }
