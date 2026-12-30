@@ -28,6 +28,11 @@ topics:
     enabled: true
     arxiv: ["prompt injection", "LLM agent attack", "weight poisoning", "parameter surgery"]
     watch: "可证伪信号逐条核对：①AI挖洞/深度伪造进入主流攻防实案 ②agent/MCP/skills生态权限提升或投毒实案 ③selfupdate/签名机制集中爆雷（Go事件为首个样本）④slop投毒进官方通报 ⑤Go三库修复版下游落地率；风险信号：应急响应时长恶化/防御侧AI化滞后"
+  - id: llm-runtime
+    name: LLM运行时（观察期）
+    dir: ""
+    enabled: false    # 2026-12-30 用户拍板：词表纳管+观察期（目标=格局+选型两者），不进周报③/巡检；信号经 tavily queries +LLM inference runtime release（sources.yaml）+ GitHub trending/HN 全局采集覆盖；基线与判据见根目录 2026-12-30-LLM运行时-观察期基线.md
+    watch: "三条可证伪信号线（12-30 立，命中≥1条升格独立课题或并入Agent范式伞形，全不命中维持观察）：①新真引擎出现——非 llama.cpp/candle/vLLM/SGLang/MLX 换壳（门面繁殖不算，引擎层格局松动才算）；②Rust引擎进生产——mistral.rs/candle 系被大厂部署（对比文/教学仓不算）；③单文件/秒级冷启动成分发标准——llamafile 模式被主流模型发布方采纳；评估点=W55/W56（攒2-3期周报材料）"
 archived:            # 认知归档：仅存档，不巡检不进周报
   - {id: tryboxi, name: tryboxi, file: 2026-11-05-tryboxi-项目调研.md}
   - {id: rea, name: REA逆向框架, file: 2026-10-12-REA-逆向框架调研.md}
